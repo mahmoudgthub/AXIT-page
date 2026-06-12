@@ -1,0 +1,572 @@
+* {
+   margin: 0;
+   padding: 0;
+
+   font-family: cairo;
+}
+
+header {
+   background-color: black;
+
+   height: 75px;
+
+   padding-top: calc(auto + 20px);
+   padding-bottom: calc(auto + 20px);
+
+}
+
+.continer {
+   width: 80%;
+   margin-left: auto;
+   margin-right: auto;
+}
+
+header .continer,
+.part-2 .continer,
+.part-3 .continer,
+.part-4 .continer {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+
+header .continer .right {
+   font-size: 40px;
+   color: white;
+
+   animation-name: slider-from-left-to-right;
+   animation-duration: 1s;
+
+
+}
+
+/* Animation */
+
+@keyframes slider-from-left-to-right {
+
+   from {
+      transform: translateX(-200%);
+   }
+
+   to {
+      transform: translateX(0%);
+   }
+
+}
+
+header .continer .right span {
+   color: #f18436;
+}
+
+header .continer .left ul {
+   list-style: none;
+
+   display: flex;
+
+   animation: up-to 1s;
+}
+
+/* Animation */
+
+@keyframes up-to {
+   from {
+      transform: translateY(-200%);
+   }
+
+   to {
+      transform: translateY(0%);
+   }
+}
+
+
+header .continer .left ul li {
+   transition: all .3s;
+}
+
+header .continer .left ul li:hover {
+   transform: translateY(-3px);
+}
+
+header .continer .left ul li a {
+
+   margin-left: 50px;
+
+   color: rgb(195, 191, 191);
+
+   text-decoration: none;
+
+   transition: all .3s;
+}
+
+header .continer .left ul li a:hover {
+   color: #f18436;
+}
+
+.part-2 {
+   background:
+      linear-gradient(rgba(0, 0, 0, .55),
+         rgba(0, 0, 0, .55)),
+
+      url(ss.jpg);
+
+   background-size: cover;
+   background-position: center;
+   background-repeat: no-repeat;
+
+   height: calc(100vh - 60px);
+}
+
+.part-2 .continer .right .pragraph {
+   color: white;
+
+   margin-top: 70px;
+   font-size: 70px;
+}
+
+.part-2 .continer .right span {
+   color: #f18436;
+}
+
+.part-2 .continer .right h2 {
+   margin-top: 0px;
+   color: white;
+   font-size: 24px;
+}
+
+.part-2 .continer .right .line {
+   width: 60px;
+   height: 2px;
+
+   background: white;
+
+   margin-top: 25px;
+   margin-bottom: 25px;
+}
+
+.part-2 .continer .right .pragraph-2 {
+   color: white;
+
+   margin-bottom: 25px;
+}
+
+.part-2 .continer .right button {
+   width: 135px;
+   height: 42px;
+
+   border: 2px solid white;
+
+   background: none;
+
+   color: white;
+
+   font-size: 15px;
+
+   cursor: pointer;
+   transition: all .3s;
+}
+
+.part-2 .continer .right button:hover {
+   background-color: white;
+   color: black;
+}
+
+.part-2 .continer .left form {
+   background-color: white;
+
+   text-align: center;
+
+   width: 360px;
+
+   border-radius: 3px;
+
+   margin-top: 130px;
+
+}
+
+.part-2 .continer .left form h2 {
+   background-color: #f5f5f5;
+
+   border-top-right-radius: 3px;
+   border-top-left-radius: 3px;
+
+   padding: 12px 0;
+}
+
+.part-2 .continer .left form span {
+   color: #ff9b51;
+}
+
+.part-2 .continer .left form input {
+
+   border: none;
+   border-bottom: 1px solid gray;
+
+   margin-top: 30px;
+
+   padding: 10px;
+
+   width: 80%;
+
+   outline: none;
+
+   transition: all .3s;
+
+}
+
+.part-2 .continer .left form input:hover {
+   border-bottom: 1px solid #f18436;
+}
+
+
+.part-2 .continer .left form button {
+   width: 100%;
+
+   margin-top: 50px;
+
+   padding: 20px 0;
+
+   border: none;
+
+   border-bottom-right-radius: 3px;
+   border-bottom-left-radius: 3px;
+
+   background-color: #f18436;
+
+   cursor: pointer;
+
+   color: white;
+
+   font-size: 15px;
+
+   transition: all .3s;
+}
+
+.part-2 .continer .left form button:hover {
+   background-color: black;
+}
+
+.part-2 .continer .left form button:active {
+   opacity: 0.7;
+}
+
+.part-3 {
+   /* box-shadow: 0px 0.5px 200px 0px gray; */
+
+   box-shadow: 0px 2px 15px rgba(0, 0, 0, 0.08);
+
+}
+
+.part-3 .continer {
+   /* height: 70px; */
+   padding: 20px 0;
+}
+
+
+.part-3 .continer .right .paragraph {
+   font-size: 20px;
+
+   padding-bottom: 5px;
+
+   color: black
+}
+
+.part-3 .continer .right .paragraph-2 {
+   color: gray;
+}
+
+.part-3 .continer .left i {
+   padding: 0 20px;
+
+   font-size: 40px;
+
+   color: rgb(213, 210, 210);
+
+   cursor: pointer;
+
+   transition: all .3s;
+}
+
+.part-3 .continer .left i:hover {
+   color: orange;
+
+}
+
+.background-color {
+   background-color: #f5f5f5;
+
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+
+   background-size: cover;
+   background-repeat: no-repeat;
+   background-position: center center;
+}
+
+.part-4 .continer {
+   margin-top: 100px;
+   margin-bottom: 100px;
+
+   display: flex;
+   justify-content: space-between;
+   align-items: flex-start;
+   gap: 40px;
+}
+
+.part-4 .continer .right {
+   margin-right: 70px;
+}
+
+
+.part-4 .continer .right .taps {
+   list-style: none;
+}
+
+.part-4 .continer .right .taps a {
+   text-align: center;
+
+   width: 112px;
+   height: 112px;
+
+   line-height: 112px;
+   display: block;
+
+   background: #333333;
+
+   border-bottom: 1px solid #fff;
+
+   font-size: 15px;
+
+   font-weight: 700;
+
+   color: #fff;
+
+   text-decoration: none;
+}
+
+.part-4 .continer .mid h3 {
+   font-size: 20px;
+   margin: 0;
+   padding: 0;
+   color: black;
+}
+
+.part-4 .continer .mid {
+   display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+   min-height: 336px;
+}
+
+.part-4 .continer .mid p {
+   color: gray;
+}
+
+.part-4 .continer .mid .p-2 {
+   margin-top: 25px;
+   margin-bottom: 25px;
+}
+
+.part-4 .continer .mid .down-butt {
+   width: 121px;
+   height: 46px;
+   background-color: #f18436;
+   font-size: 15px;
+
+   border-radius: 3px;
+   border: none;
+   align-items: center;
+
+   color: white;
+}
+
+/* ==================== Mobile Responsive ==================== */
+
+/* Tablets (768px and below) */
+@media (max-width: 768px) {
+   .continer {
+      width: 90%;
+   }
+
+   header {
+      height: auto;
+      padding: 15px 0;
+   }
+
+   header .continer {
+      flex-direction: column;
+      gap: 15px;
+   }
+
+   header .continer .left ul {
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+   }
+
+   header .continer .left ul li a {
+      margin-left: 0;
+      font-size: 14px;
+   }
+
+   .part-2 .continer {
+      flex-direction: column;
+      text-align: center;
+   }
+
+   .part-2 .continer .right .pragraph {
+      font-size: 50px;
+   }
+
+   .part-2 .continer .right h2 {
+      font-size: 20px;
+   }
+
+   .part-2 .continer .right .line {
+      margin-left: auto;
+      margin-right: auto;
+   }
+
+   .part-2 .continer .left form {
+      width: 100%;
+      margin-top: 30px;
+      margin-bottom: 30px;
+   }
+
+   .part-3 .continer {
+      flex-direction: column;
+      text-align: center;
+   }
+
+   .part-3 .continer .left {
+      margin-top: 20px;
+   }
+
+   .part-3 .continer .left i {
+      padding: 0 15px;
+   }
+
+   .part-4 .continer {
+      flex-direction: column;
+      margin: 30px 0;
+   }
+
+   .part-4 .continer .right {
+      margin-right: 0;
+      margin-bottom: 30px;
+   }
+
+   .part-4 .continer .right .taps a {
+      width: 90px;
+      height: 90px;
+      line-height: 90px;
+      font-size: 13px;
+   }
+
+   .part-4 .continer .mid {
+      order: -1;
+   }
+
+   .part-4 .continer .left img {
+      max-width: 100%;
+      height: auto;
+   }
+}
+
+/* Mobile phones (480px and below) */
+@media (max-width: 480px) {
+   .continer {
+      width: 95%;
+   }
+
+   header .continer .right {
+      font-size: 28px;
+   }
+
+   header .continer .left ul {
+      flex-direction: column;
+      gap: 10px;
+   }
+
+   .part-2 {
+      height: auto;
+      padding: 40px 0;
+   }
+
+   .part-2 .continer .right .pragraph {
+      font-size: 32px;
+      margin-top: 30px;
+   }
+
+   .part-2 .continer .right h2 {
+      font-size: 18px;
+      line-height: 1.3;
+   }
+
+   .part-2 .continer .right .pragraph-2 {
+      font-size: 14px;
+   }
+
+   .part-2 .continer .right button {
+      width: 100%;
+      margin-bottom: 30px;
+   }
+
+   .part-2 .continer .left form {
+      width: 100%;
+      margin-top: 0;
+   }
+
+   .part-2 .continer .left form input {
+      width: 75%;
+      font-size: 14px;
+   }
+
+   .part-3 .continer .right .paragraph {
+      font-size: 18px;
+   }
+
+   .part-3 .continer .left i {
+      padding: 0 10px;
+      font-size: 28px;
+   }
+
+   .part-4 .continer .right .taps a {
+      width: 80px;
+      height: 80px;
+      line-height: 80px;
+      font-size: 11px;
+   }
+
+   .part-4 .continer .mid h3 {
+      font-size: 16px;
+      padding: 15px 0;
+   }
+
+   .part-4 .continer .mid p {
+      font-size: 13px;
+   }
+}
+
+/* Very small devices (320px and below) */
+@media (max-width: 320px) {
+   .part-2 .continer .right .pragraph {
+      font-size: 24px;
+   }
+
+   .part-2 .continer .right h2 {
+      font-size: 16px;
+   }
+
+   header .continer .left ul li a {
+      margin-left: 0;
+      font-size: 12px;
+   }
+
+   .part-4 .continer .right .taps a {
+      width: 70px;
+      height: 70px;
+      line-height: 70px;
+      font-size: 10px;
+   }
+}
